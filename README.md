@@ -38,8 +38,8 @@ A production-ready machine learning pipeline for MNIST digit classification, fea
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd <repo-name>
+git clone https://github.com/ankit8453/mnist-ml-pipeline3
+cd mnist-ml-pipeline3
 ```
 
 ### 2. Create Virtual Environment

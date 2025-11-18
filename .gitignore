@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# Model files (trained models can be large)
+models/*.h5
+models/*.keras
+models/*.pb
+models/*.ckpt
+models/*.pth
+
+# Keep the metrics JSON but ignore models
+!models/mnist_training_metrics.json
+
+# Data files
+data/*.npz
+data/*.npy
+data/*.csv
+*.pkl
+*.pickle
+
+# TensorFlow
+*.tfevents.*
+checkpoint
+model.ckpt.*
+
+# Prefect
+.prefect/
+prefect.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Environment variables
+.env
+.env.local
+
+# Docker
+*.dockerignore
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Assets - keep directory but ignore large files
+assets/*.mp4
+assets/*.avi
+assets/*.mov
+
+# Reports - keep if they exist
+!REPORT.md
+!README.md
